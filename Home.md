@@ -1,6 +1,4 @@
-Welcome to the itushcars wiki!
-
-# Figma wireframes
+# Welcome to the itushcars wiki!
 
 # One Pager
 # || ITUSHCARS SYSTEM
@@ -49,7 +47,8 @@ The purpose of the this module is to allow admin to add available cars
 
 # Design Using figma wireframes
 [figma wireframes link](https://www.figma.com/file/e69hlJAsaMMQn0m2LFVrpl/itushcars?type=design&node-id=7%3A181&mode=design&t=OqrvwGyRSPAssBTf-1)
-# Structural models
+
+# Architectural diagrams
 ## Flow chart
 [follow this link to view flow chart image](https://lucid.app/lucidchart/49d6718f-923d-454b-9d78-1c6eee6de425/edit?viewport_loc=-387%2C125%2C2824%2C1249%2C0_0&invitationId=inv_178f7209-a8fc-401b-85f3-6fc7b14386ce)
 ![itushcarsflowchart](https://github.com/Itush254/itushcars/assets/116945384/cc12a0be-9265-4b79-83be-c30db740b6a0)
