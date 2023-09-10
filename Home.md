@@ -1,6 +1,10 @@
 Welcome to the itushcars wiki!
 
 # Figma wireframes
+
+# One Pager
+
+# Design Using figma wireframes
 [figma wireframes link](https://www.figma.com/file/e69hlJAsaMMQn0m2LFVrpl/itushcars?type=design&node-id=7%3A181&mode=design&t=OqrvwGyRSPAssBTf-1)
 # Structural models
 ## Flow chart
