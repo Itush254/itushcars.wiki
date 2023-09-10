@@ -3,6 +3,31 @@ Welcome to the itushcars wiki!
 # Figma wireframes
 
 # One Pager
+# || ITUSHCARS SYSTEM
+### July 19, 2023
+## 1.Project Description
+### 1.1	Project Description
+ITUSHCARS is a project for a carhiring company in Nairobi Kenya. ITUSHCARS want to increase it market reach therefore there is need for a website to help advertise and manage the business.
+### 1.2 Problem Addressed
+ITUHCARS website will help to:
+* To increase the business credibility. A website is an opportunity to make a great first impression and give people comfort that the business is real.
+* The website will help to Showcase the business to prospective customers.
+* The website will increase chance of getting more leads.
+* The website will help save time and improve customer service because it will contain basic information about the business.
+
+## 2. Project Scope
+In order to achieve the above named, the project will implement a responsive website that will be accessible over the internet through: -
+* Smart phones
+* Small devices (ipad and ipad-like devices).
+* Laptops, desktops and large system 
+
+The functionalities that will be implemented at a high level are: -
+### Membership Module
+Membership module will include: -
+* New members’ registration process and records keeping.
+* Maintenance of existing membership records.
+* Management of members requests 
+
 
 # Design Using figma wireframes
 [figma wireframes link](https://www.figma.com/file/e69hlJAsaMMQn0m2LFVrpl/itushcars?type=design&node-id=7%3A181&mode=design&t=OqrvwGyRSPAssBTf-1)
