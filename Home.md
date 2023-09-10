@@ -5,28 +5,46 @@ Welcome to the itushcars wiki!
 # One Pager
 # || ITUSHCARS SYSTEM
 ### July 19, 2023
-## 1.Project Description
+## 1. Project Description
 ### 1.1	Project Description
-ITUSHCARS is a project for a carhiring company in Nairobi Kenya. ITUSHCARS want to increase it market reach therefore there is need for a website to help advertise and manage the business.
+ITUSHCARS is a project for a car-hiring company in Nairobi Kenya. ITUSHCARS wants to increase its market reach therefore there is a need for a website to help advertise and manage the business.
 ### 1.2 Problem Addressed
 ITUHCARS website will help to:
 * To increase the business credibility. A website is an opportunity to make a great first impression and give people comfort that the business is real.
 * The website will help to Showcase the business to prospective customers.
-* The website will increase chance of getting more leads.
+* The website will increase the chance of getting more leads.
 * The website will help save time and improve customer service because it will contain basic information about the business.
 
 ## 2. Project Scope
-In order to achieve the above named, the project will implement a responsive website that will be accessible over the internet through: -
-* Smart phones
+In order to achieve the above-named, the project will implement a responsive website that will be accessible over the internet through: -
+* Smartphones
 * Small devices (ipad and ipad-like devices).
 * Laptops, desktops and large system 
 
 The functionalities that will be implemented at a high level are: -
 ### Membership Module
 Membership module will include: -
-* New members’ registration process and records keeping.
+* New members’ registration process and record keeping.
 * Maintenance of existing membership records.
-* Management of members requests 
+* Management of members' requests 
+
+### Booking Module
+The Company offers cars to its members. The booking module will include: -
+* Car booking process
+* Book request approval process
+
+### Car adding Module
+The purpose of the this module is to allow admin to add available cars
+
+
+## 3. Risks
+1. Data Breaches: Customer personal information, such as names, addresses, and payment details, may be compromised in data breaches, leading to identity theft or financial loss.
+2.	Unauthorized Access: Weak authentication systems can result in unauthorized access to user accounts and sensitive data, including reservation details and payment information.
+3.	Phishing Attacks: Cybercriminals may impersonate the car hire service to deceive users into revealing their personal or financial information.
+4.	Malware and Ransomware: Malicious software can infect the website, disrupting operations or encrypting data, demanding a ransom for decryption.
+5.	Website Downtime: Technical issues, traffic spikes, or cyberattacks can cause website downtime, resulting in lost business and customer frustration.
+6.	Reputation Damage: Negative reviews, complaints, or publicized incidents can harm the car hire service's reputation and lead to decreased customer trust. 
+
 
 
 # Design Using figma wireframes
